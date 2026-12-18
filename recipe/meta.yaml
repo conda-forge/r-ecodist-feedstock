@@ -3,7 +3,7 @@
 
 package:
   name: r-ecodist
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e0a27ead727152d11b0093301983c1d88d7a3ee6a6396268e8581100baf43d98
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
